@@ -1,0 +1,390 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(analysis_report_simple.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+(<local-path>
+Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+(<local-path>))
+(<local-path>)
+(<local-path>)
+(<local-path>
+(<local-path>)
+(<local-path>
+(<local-path>))
+(<local-path>))
+(<local-path>
+(<local-path>
+(<local-path>)
+(<local-path>
+fg)
+(<local-path>
+)))
+(<local-path>)
+(<local-path>)
+(<local-path>
+For additional information on amsmath, use the `?' option.
+(<local-path>
+(<local-path>))
+(<local-path>)
+(<local-path>))
+(<local-path>
+(<local-path>))
+ (<local-path>
+(<local-path>
+ty)
+(<local-path>
+)
+(<local-path>
+keys.sty)
+(<local-path>
+ty
+(<local-path>)
+(<local-path>
+.sty))
+(<local-path>)
+(<local-path>
+.sty)
+(<local-path>)
+(<local-path>
+(<local-path>)
+(<local-path>
+lestring.sty
+(<local-path>
+)))
+(<local-path>)
+(<local-path>)
+(<local-path>)
+(<local-path>)
+(<local-path>)
+(<local-path>
+(<local-path>
+.sty))
+(<local-path>))
+(<local-path>
+(<local-path>)
+
+(<local-path>
+echeck.sty
+(<local-path>
+ounter.sty)))
+(<local-path>)
+(<local-path>)
+(<local-path>
+(<local-path>)
+(<local-path>))
+ (<local-path>
+) (<local-path>
+) (<local-path>)
+(<local-path>
+tex.def)
+No file analysis_report_simple.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(<local-path>
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(<local-path>
+ase.sty
+(<local-path>
+fg)) (<local-path>
+(<local-path>)
+(<local-path>)
+) (<local-path>)
+(<local-path>)
+No file analysis_report_simple.toc.
+[1{<local-path>}]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[2]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[3]
+Overfull \hbox (27.36147pt too wide) in paragraph at lines 182--192
+ [][] 
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[4]
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.221     \item \textbf
+                       {U.K. Costs}: Financial sector adjustment
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.221     \item \textbf
+                       {U.K. Costs}: Financial sector adjustment
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.221     \item \textbf
+                       {U.K. Costs}: Financial sector adjustment
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.222     \item \textbf
+                       {Convergence Process}: Economic cycle synchronization
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.222     \item \textbf
+                       {Convergence Process}: Economic cycle synchronization
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.222     \item \textbf
+                       {Convergence Process}: Economic cycle synchronization
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.223     \item \textbf
+                       {Monetary Policy}: ECB unified framework
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.223     \item \textbf
+                       {Monetary Policy}: ECB unified framework
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.223     \item \textbf
+                       {Monetary Policy}: ECB unified framework
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.224 \end{itemize}
+                   
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[5]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[6]
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.308     \item \textbf
+                       {External Buffer}: Protection against external shocks
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.308     \item \textbf
+                       {External Buffer}: Protection against external shocks
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.308     \item \textbf
+                       {External Buffer}: Protection against external shocks
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.309     \item \textbf
+                       {Policy Flexibility}: Greater monetary and fiscal pol...
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.309     \item \textbf
+                       {Policy Flexibility}: Greater monetary and fiscal pol...
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.309     \item \textbf
+                       {Policy Flexibility}: Greater monetary and fiscal pol...
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.310     \item \textbf
+                       {International Influence}: Enhanced global economic role
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.310     \item \textbf
+                       {International Influence}: Enhanced global economic role
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.310     \item \textbf
+                       {International Influence}: Enhanced global economic role
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.311 \end{itemize}
+                   
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[7]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[8]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[9]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[10] (analysis_report_simple.aux)
+
+Package rerunfilecheck Warning: File `analysis_report_simple.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information) <<local-path>
+cal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <<local-path>
+ata\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk> <<local-path>
+n\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <<local-path>
+s\anden\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C
+:\Users\anden\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.
+pk> <<local-path>
+m1000.pk> <<local-path>
+00\ecbx1000.pk> <<local-path>
+c/dpi600\ecrm1200.pk> <<local-path>
+ppen/ec/dpi600\ecbx1728.pk><<local-path>
+type1/public/amsfonts/cm/cmmi10.pfb><<local-path>
+eX/fonts/type1/public/amsfonts/cm/cmr10.pfb><<local-path>
+ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+Output written on analysis_report_simple.pdf (10 pages, 175561 bytes).
+Transcript written on analysis_report_simple.log.
