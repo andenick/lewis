@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.1",
+  "project": "lewis",
+  "site": "lewis.heterodata.org",
+  "generated_at": "2026-08-31",
+  "reproduction_legend": {
+    "pipeline": "fully reproduced by this package's scripts from public APIs",
+    "documented": "served by the site and documented here with full provenance; inputs are hand-assembled or built by the project pipeline in Technical/ (see the series' DPR)"
+  },
+  "series": [
+    {
+      "series_id": "wb_all",
+      "title": "World Bank WDI - all countries (long)",
+      "description": "Long panel of five World Development Indicators (current account USD and % GDP, exports, imports, GDP) for 28 economies, 2000-2024.",
+      "group": "worldbank",
+      "source": {
+        "name": "World Bank World Development Indicators",
+        "url": "https://api.worldbank.org/v2/",
+        "retrieved": "2026-08-31",
+        "license": "CC BY-4.0"
+      },
+      "construction": {
+        "reproduction": "pipeline",
+        "method": "Direct API pull, filtered to the fixed 28-economy set and 2000-2024",
+        "scripts": ["L01_fetch_worldbank_wdi.py", "P01_construct_wb_panels.py"],
+        "transformations": ["api_to_long_csv"],
+        "dpr": "D01_worldbank_wdi_dpr.md"
+      },
+      "units": "per indicator (USD or % of GDP)",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": "Values refresh with WDI revisions; deployed snapshot was collected 2025-10-06."}
+    },
+    {
+      "series_id": "wb_current_account_pct_gdp",
+      "title": "Current account balance (% GDP) - wide panel",
+      "description": "Current account balance (BN.CAB.XOKA.GD.ZS) as % of GDP, 27 economies x 2000-2024, one column per economy.",
+      "group": "worldbank",
+      "source": {
+        "name": "World Bank WDI (BN.CAB.XOKA.GD.ZS)",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/BN.CAB.XOKA.GD.ZS",
+        "retrieved": "2026-08-31",
+        "license": "CC BY-4.0"
+      },
+      "construction": {
+        "reproduction": "pipeline",
+        "method": "API pull pivoted year x economy over the fixed 27-economy set",
+        "scripts": ["L01_fetch_worldbank_wdi.py", "P01_construct_wb_panels.py"],
+        "transformations": ["long_to_wide_pivot"],
+        "dpr": "D01_worldbank_wdi_dpr.md"
+      },
+      "units": "% of GDP",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": "Live-refreshable on the site via the worldbank adapter."}
+    },
+    {
+      "series_id": "wb_current_account_usd",
+      "title": "Current account balance (USD) - wide panel",
+      "description": "Current account balance, current USD (BN.CAB.XOKA.CD), 27 economies x 2000-2024.",
+      "group": "worldbank",
+      "source": {
+        "name": "World Bank WDI (BN.CAB.XOKA.CD)",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/BN.CAB.XOKA.CD",
+        "retrieved": "2026-08-31",
+        "license": "CC BY-4.0"
+      },
+      "construction": {
+        "reproduction": "pipeline",
+        "method": "API pull pivoted year x economy over the fixed 27-economy set",
+        "scripts": ["L01_fetch_worldbank_wdi.py", "P01_construct_wb_panels.py"],
+        "transformations": ["long_to_wide_pivot"],
+        "dpr": "D01_worldbank_wdi_dpr.md"
+      },
+      "units": "current USD",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": ""}
+    },
+    {
+      "series_id": "wb_gdp_current_usd",
+      "title": "GDP (current USD) - wide panel",
+      "description": "Gross domestic product, current USD (NY.GDP.MKTP.CD), 27 economies x 2000-2024.",
+      "group": "worldbank",
+      "source": {
+        "name": "World Bank WDI (NY.GDP.MKTP.CD)",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD",
+        "retrieved": "2026-08-31",
+        "license": "CC BY-4.0"
+      },
+      "construction": {
+        "reproduction": "pipeline",
+        "method": "API pull pivoted year x economy over the fixed 27-economy set",
+        "scripts": ["L01_fetch_worldbank_wdi.py", "P01_construct_wb_panels.py"],
+        "transformations": ["long_to_wide_pivot"],
+        "dpr": "D01_worldbank_wdi_dpr.md"
+      },
+      "units": "current USD",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": ""}
+    },
+    {
+      "series_id": "wb_exports_usd",
+      "title": "Exports of goods & services (USD) - wide panel",
+      "description": "Exports of goods and services, current USD (BX.GSR.GNFS.CD), 27 economies x 2000-2024.",
+      "group": "worldbank",
+      "source": {
+        "name": "World Bank WDI (BX.GSR.GNFS.CD)",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/BX.GSR.GNFS.CD",
+        "retrieved": "2026-08-31",
+        "license": "CC BY-4.0"
+      },
+      "construction": {
+        "reproduction": "pipeline",
+        "method": "API pull pivoted year x economy over the fixed 27-economy set",
+        "scripts": ["L01_fetch_worldbank_wdi.py", "P01_construct_wb_panels.py"],
+        "transformations": ["long_to_wide_pivot"],
+        "dpr": "D01_worldbank_wdi_dpr.md"
+      },
+      "units": "current USD",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": ""}
+    },
+    {
+      "series_id": "wb_imports_usd",
+      "title": "Imports of goods & services (USD) - wide panel",
+      "description": "Imports of goods and services, current USD (BM.GSR.GNFS.CD), 27 economies x 2000-2024.",
+      "group": "worldbank",
+      "source": {
+        "name": "World Bank WDI (BM.GSR.GNFS.CD)",
+        "url": "https://api.worldbank.org/v2/country/all/indicator/BM.GSR.GNFS.CD",
+        "retrieved": "2026-08-31",
+        "license": "CC BY-4.0"
+      },
+      "construction": {
+        "reproduction": "pipeline",
+        "method": "API pull pivoted year x economy over the fixed 27-economy set",
+        "scripts": ["L01_fetch_worldbank_wdi.py", "P01_construct_wb_panels.py"],
+        "transformations": ["long_to_wide_pivot"],
+        "dpr": "D01_worldbank_wdi_dpr.md"
+      },
+      "units": "current USD",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": ""}
+    },
+    {
+      "series_id": "fred_trade",
+      "title": "FRED trade & external-sector series (long)",
+      "description": "19 FRED series: U.S. trade balances and flows (goods, goods & services, value-added, current account, net foreign investment) plus bilateral and trade-weighted exchange rates.",
+      "group": "fred",
+      "source": {
+        "name": "Federal Reserve Economic Data (FRED), St. Louis Fed",
+        "url": "https://api.stlouisfed.org/fred/series/observations",
+        "retrieved": "2026-08-31",
+        "license": "FRED terms of use; free API key required"
+      },
+      "construction": {
+        "reproduction": "pipeline",
+        "method": "Per-series FRED API pull, concatenated long with a year column and category tag",
+        "scripts": ["L02_fetch_fred_trade.py", "P02_construct_fred_trade.py"],
+        "transformations": ["api_to_long_csv", "derive_year_from_date"],
+        "dpr": "D02_fred_trade_dpr.md"
+      },
+      "units": "mixed (per series; millions of USD for BoP series, index/rate units for FX)",
+      "frequency": "mixed (monthly, quarterly, annual)",
+      "coverage": {"start": "1947", "end": "2026"},
+      "quality": {"status": "verified", "notes": "Coverage depends on the FRED vintage at run time (2026-08 build runs through 2026-08); the deployed snapshot is dated 2025-09-29. The site's live refresh covers the 6 core BoP series."}
+    },
+    {
+      "series_id": "bea_iip",
+      "title": "U.S. International Investment Position (BEA, long)",
+      "description": "16 annual BEA IIP series (U.S. assets, liabilities, net IIP and their direct-investment, portfolio, other-investment, reserves and derivatives components), 1976 onward.",
+      "group": "fof",
+      "source": {
+        "name": "U.S. Bureau of Economic Analysis, International Investment Position (via FRED series IIP*)",
+        "url": "https://fred.stlouisfed.org/releases/?rid=114",
+        "retrieved": "2026-08-31",
+        "license": "BEA data are U.S. government works (public domain); FRED terms apply"
+      },
+      "construction": {
+        "reproduction": "pipeline",
+        "method": "Per-series FRED API pull with series metadata, concatenated long",
+        "scripts": ["L03_fetch_bea_iip.py", "P03_construct_bea_iip.py"],
+        "transformations": ["api_to_long_csv", "merge_series_metadata"],
+        "dpr": "D03_bea_iip_dpr.md"
+      },
+      "units": "millions of USD (per units_short column)",
+      "frequency": "annual",
+      "coverage": {"start": "1976", "end": "2025"},
+      "quality": {"status": "verified", "notes": "IIP series start 1976 and now run through the 2025 reference year in the current FRED vintage; the deployed snapshot is an ALFRED pull dated 2025-05-15 ending 2024."}
+    },
+    {
+      "series_id": "us_bop",
+      "title": "United States - Balance of Payments (% GDP)",
+      "description": "Full U.S. balance of payments in shares of GDP: goods, services, primary and secondary income, capital and financial accounts (BPM6 line structure), 1960-2024.",
+      "group": "bop",
+      "source": {
+        "name": "BEA International Transactions (BPM6); GDP denominator from World Bank WDI",
+        "url": "https://apps.bea.gov/iTable/?iTable=1%3A28",
+        "retrieved": "2025-10-06",
+        "license": "Public domain (U.S. government work); CC BY-4.0 (World Bank GDP)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Levels assembled from BEA International Transactions tables into BoP_USRData_NA.xlsx (coursework-era workbook, not redistributable), each line divided by World Bank GDP (column GDP_Wbank); shares stored as decimal fractions",
+        "scripts": [],
+        "transformations": ["level_to_share_of_gdp"],
+        "dpr": "D04_bop_country_panels_dpr.md"
+      },
+      "units": "share of GDP (decimal fraction; 0.01 = 1%)",
+      "frequency": "annual",
+      "coverage": {"start": "1960", "end": "2024"},
+      "quality": {"status": "known_issues", "notes": "Final years are sparse (2024 largely NaN). Rebuild path from BEA iTable documented in the DPR."}
+    },
+    {
+      "series_id": "uk_bop",
+      "title": "United Kingdom - Balance of Payments (% GDP)",
+      "description": "U.K. balance of payments aggregates in shares of GDP from the ONS Pink Book structure, 1946-2023.",
+      "group": "bop",
+      "source": {
+        "name": "ONS Balance of Payments (Pink Book); GDP denominator from World Bank WDI",
+        "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments",
+        "retrieved": "2025-10-06",
+        "license": "Open Government Licence v3.0 (ONS); CC BY-4.0 (World Bank GDP)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Levels assembled from ONS Pink Book tables into BoP_UKRData_NA.xlsx (coursework-era workbook, not redistributable), divided by World Bank GDP",
+        "scripts": [],
+        "transformations": ["level_to_share_of_gdp"],
+        "dpr": "D04_bop_country_panels_dpr.md"
+      },
+      "units": "share of GDP (decimal fraction)",
+      "frequency": "annual",
+      "coverage": {"start": "1946", "end": "2023"},
+      "quality": {"status": "known_issues", "notes": "1946-1947 rows are all NaN; substantive data begin 1948."}
+    },
+    {
+      "series_id": "ger_bop",
+      "title": "Germany - Balance of Payments (% GDP)",
+      "description": "German balance of payments in shares of GDP from Deutsche Bundesbank statistics, 1971-2024 (pre-1991: West Germany).",
+      "group": "bop",
+      "source": {
+        "name": "Deutsche Bundesbank Balance of Payments; GDP denominator from World Bank WDI",
+        "url": "https://www.bundesbank.de/en/statistics/foreign-sector/balance-of-payments",
+        "retrieved": "2025-10-06",
+        "license": "Bundesbank terms (reproduction with attribution permitted); CC BY-4.0 (World Bank GDP)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Levels assembled from Bundesbank BoP tables into BoP_GermanyRData_NA.xlsx (coursework-era workbook, not redistributable), divided by World Bank GDP",
+        "scripts": [],
+        "transformations": ["level_to_share_of_gdp"],
+        "dpr": "D04_bop_country_panels_dpr.md"
+      },
+      "units": "share of GDP (intended: decimal fraction)",
+      "frequency": "annual",
+      "coverage": {"start": "1971", "end": "2024"},
+      "quality": {"status": "known_issues", "notes": "SCALE DEFECT (inherited from the source workbook): values are consistent with national-currency millions divided by USD GDP, i.e. roughly a millionth of a true share (1971 merchandise-export share stored as 1.49e-7 where the true share is about 0.09). Do not compare levels against us_bop/uk_bop without rescaling. See D04."}
+    },
+    {
+      "series_id": "cross_country_bop",
+      "title": "Cross-country BoP comparison",
+      "description": "Harmonized current-account and trade-balance comparison across the US, UK and Germany, 1960-2020.",
+      "group": "bop",
+      "source": {
+        "name": "BEA / ONS / Bundesbank (harmonized)",
+        "url": "https://apps.bea.gov/iTable/?iTable=1%3A28",
+        "retrieved": "2025-10-06",
+        "license": "Mixed (see the three national sources)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Derived from the three country panels (us_bop, uk_bop, ger_bop) aligned on overlapping years and a common line structure",
+        "scripts": [],
+        "transformations": ["align_country_panels"],
+        "dpr": "D04_bop_country_panels_dpr.md"
+      },
+      "units": "% of GDP",
+      "frequency": "annual",
+      "coverage": {"start": "1960", "end": "2020"},
+      "quality": {"status": "verified", "notes": "Comparison window ends 2020 in the deployed snapshot."}
+    },
+    {
+      "series_id": "itv_master",
+      "title": "ITV master panel (country x year, 100+ indicators)",
+      "description": "The International Transfer of Value master panel: national accounts, trade structure, external debt, labor productivity and Kohler unequal-exchange estimates for 264 country codes (220 economies plus 44 World Bank aggregates), 1950-2026 index / 1950-2024 covered span.",
+      "group": "itv",
+      "source": {
+        "name": "Composite: World Bank WDI, IMF BOP/IIP/COFER/DOTS, OECD TiVA/FDI/DAC, UN Comtrade, Penn World Table, Maddison, BIS, UNCTAD and others",
+        "url": "https://lewis.heterodata.org/methodology",
+        "retrieved": "2026-06-02",
+        "license": "Mixed per upstream source (all public; see D05)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Lewis AnuData pipeline: 31 loaders (L01-L31) fetch public sources, processors P01-P32 harmonize, classify core/periphery and estimate Kohler (2003) unequal exchange, Ricci (2021) robustness, income drain, debt drain and composite ITV; P21 assembles the master panel (102 columns). The pipeline ships in the site's /code bundle.",
+        "scripts": [],
+        "transformations": ["multi_source_harmonization", "cp_classification", "kohler_unequal_exchange", "master_panel_assembly"],
+        "dpr": "D05_itv_panels_dpr.md"
+      },
+      "units": "mixed (USD, % GDP, indices, person-hours)",
+      "frequency": "annual",
+      "coverage": {"start": "1950", "end": "2026"},
+      "quality": {"status": "known_issues", "notes": "1950-1959 is a narrow historical block (9 PWT-based indicators, 183 economies); the broad panel starts 1960; 2025-2026 hold single USA rows (trade_weighted_usd only). 18,977 rows. Coverage measures are named on /methodology and asserted by the site's selfcheck."}
+    },
+    {
+      "series_id": "itv_country_means",
+      "title": "ITV country means",
+      "description": "Per-economy means of the ITV master panel indicators (264 rows), used by the site's country-profile pages.",
+      "group": "itv",
+      "source": {
+        "name": "Derived from itv_master",
+        "url": "https://lewis.heterodata.org/methodology",
+        "retrieved": "2026-06-02",
+        "license": "As itv_master (see D05)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Group-mean of itv_master by country across covered years",
+        "scripts": [],
+        "transformations": ["group_mean_by_country"],
+        "dpr": "D05_itv_panels_dpr.md"
+      },
+      "units": "mixed (as itv_master)",
+      "frequency": "irregular (per-country summary)",
+      "coverage": {"start": "1950", "end": "2024"},
+      "quality": {"status": "known_issues", "notes": "A quirk of the deployed export: its 'year' columns read 1984/1992 (the min/max of USA sample years) while the means span the full panel; treat it as a summary keyed by country, not a time series."}
+    },
+    {
+      "series_id": "global_country_summary",
+      "title": "Country data-coverage summary",
+      "description": "Per-country observation counts, covered years, indicator counts, source lists and latest GDP across the harmonized stores (28 rows).",
+      "group": "global",
+      "source": {
+        "name": "Derived from the Lewis harmonized data stores",
+        "url": "https://lewis.heterodata.org/methodology",
+        "retrieved": "2025-10-06",
+        "license": "As upstream (World Bank, IMF, national sources; see D06)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Coverage census over the harmonized stores, grouped by country (built by the project's unified loaders in Technical/src/data/)",
+        "scripts": [],
+        "transformations": ["coverage_census"],
+        "dpr": "D06_unified_and_global_dpr.md"
+      },
+      "units": "counts / current USD",
+      "frequency": "irregular (snapshot)",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": "Snapshot tied to the 2025-10-06 collection."}
+    },
+    {
+      "series_id": "global_regional",
+      "title": "Regional aggregates",
+      "description": "Aggregated coverage and value totals by region (7 rows).",
+      "group": "global",
+      "source": {
+        "name": "Derived from the Lewis harmonized data stores",
+        "url": "https://lewis.heterodata.org/methodology",
+        "retrieved": "2025-10-06",
+        "license": "As upstream (see D06)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Regional grouping of the country-level census",
+        "scripts": [],
+        "transformations": ["regional_aggregation"],
+        "dpr": "D06_unified_and_global_dpr.md"
+      },
+      "units": "counts / current USD",
+      "frequency": "irregular (snapshot)",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": ""}
+    },
+    {
+      "series_id": "global_temporal",
+      "title": "Temporal coverage analysis",
+      "description": "Observation counts per year across the harmonized stores, 2000-2024.",
+      "group": "global",
+      "source": {
+        "name": "Derived from the Lewis harmonized data stores",
+        "url": "https://lewis.heterodata.org/methodology",
+        "retrieved": "2025-10-06",
+        "license": "As upstream (see D06)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Yearly census over the harmonized stores",
+        "scripts": [],
+        "transformations": ["temporal_census"],
+        "dpr": "D06_unified_and_global_dpr.md"
+      },
+      "units": "counts",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": ""}
+    },
+    {
+      "series_id": "unified_bop",
+      "title": "Unified Balance of Payments (long, multi-source)",
+      "description": "Harmonized long panel of balance-of-payments indicators across the project's collected sources (World Bank, IMF, national), 2000-2024.",
+      "group": "unified",
+      "source": {
+        "name": "BEA / ONS / Bundesbank / IMF / World Bank (harmonized)",
+        "url": "https://lewis.heterodata.org/methodology",
+        "retrieved": "2025-10-06",
+        "license": "Mixed per upstream source (see D06)"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Unified loaders (Technical/src/data/unified_data_loader.py in this repo) concatenate the collected per-source stores into one long schema (country, country_name, year, indicator, value, units, source, frequency)",
+        "scripts": [],
+        "transformations": ["multi_source_concat", "schema_normalization"],
+        "dpr": "D06_unified_and_global_dpr.md"
+      },
+      "units": "per indicator (declared per row in the units column)",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": "1,366 rows; source column preserves origin."}
+    },
+    {
+      "series_id": "unified_gdp",
+      "title": "Unified GDP (long)",
+      "description": "Harmonized GDP panel across World Bank and IMF sources, 2000-2024.",
+      "group": "unified",
+      "source": {
+        "name": "World Bank / IMF (harmonized)",
+        "url": "https://lewis.heterodata.org/methodology",
+        "retrieved": "2025-10-06",
+        "license": "CC BY-4.0 (World Bank); IMF terms"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Same unified-loader concatenation restricted to GDP indicators",
+        "scripts": [],
+        "transformations": ["multi_source_concat", "schema_normalization"],
+        "dpr": "D06_unified_and_global_dpr.md"
+      },
+      "units": "current USD",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": "1,316 rows."}
+    },
+    {
+      "series_id": "unified_trade",
+      "title": "Unified trade (long)",
+      "description": "Harmonized trade panel across World Bank, OECD and UN Comtrade sources, 2000-2024.",
+      "group": "unified",
+      "source": {
+        "name": "World Bank / OECD / UN Comtrade (harmonized)",
+        "url": "https://lewis.heterodata.org/methodology",
+        "retrieved": "2025-10-06",
+        "license": "CC BY-4.0 (World Bank); OECD terms; Comtrade terms"
+      },
+      "construction": {
+        "reproduction": "documented",
+        "method": "Same unified-loader concatenation restricted to trade indicators",
+        "scripts": [],
+        "transformations": ["multi_source_concat", "schema_normalization"],
+        "dpr": "D06_unified_and_global_dpr.md"
+      },
+      "units": "per indicator (declared per row)",
+      "frequency": "annual",
+      "coverage": {"start": "2000", "end": "2024"},
+      "quality": {"status": "verified", "notes": "1,326 rows."}
+    }
+  ]
+}
