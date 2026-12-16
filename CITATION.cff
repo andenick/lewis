@@ -7,3 +7,12 @@ authors:
     given-names: Nicholas
     website: "https://www.nickanderson.us/"
 repository-code: "https://github.com/andenick/lewis"
+license: MIT
+abstract: >-
+  A collection of international economics tools for working with trade data
+  and reproducing analyses in Python. The MIT license covers
+  the code. See LICENSE for the separate terms for data.
+keywords:
+  - international-economics
+  - trade
+  - python
