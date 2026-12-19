@@ -1,0 +1,12 @@
+# Caller for the shared private-path checker (Portable Paths Standard, section 6).
+# Manual trigger only for now: the shared checker repository is not public yet, so a push or
+# pull_request trigger would fail. Once it is published, switch `on:` to [push, pull_request]
+# and pin the reusable workflow to a full commit SHA.
+name: path-check
+on: workflow_dispatch
+jobs:
+  path-check:
+    uses: <owner>/<repo>/.github/workflows/path-check.yml@<sha>   # pin the full commit SHA
+    with:
+      visibility: public
+      history: true

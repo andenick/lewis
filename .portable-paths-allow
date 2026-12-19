@@ -1,0 +1,122 @@
+# Exemptions for the Portable Paths checker. Every file listed here has one public reason for all of its
+# flagged lines (stated per entry). Owner: repository-maintainer. No whole-repository wildcard.
+
+[[allow]]
+path = "CITATION.cff"
+reason = "Owner name and personal-site link; allowed in every public repository by the ratified author identity policy"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "LICENSE"
+reason = "Owner name and personal-site link; allowed in every public repository by the ratified author identity policy"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/debug_analysis_results.py"
+reason = "Break-type label for a historical economic episode in analysis code; unrelated to any private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/generate_z1_bop_package.py"
+reason = "Break-type label for a historical economic episode in analysis code; unrelated to any private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/run_z1_bop_analysis.py"
+reason = "Break-type label for a historical economic episode in analysis code; unrelated to any private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/z1_bop_pdf_package_generator.py"
+reason = "Break-type label for a historical economic episode in analysis code; unrelated to any private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/docs/methodology_report.tex"
+reason = "Bibliography entry for a published 1954 paper by an unrelated author"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/analysis/Trade_Visualization_NA.Rmd"
+reason = "Historical German chancellor named in a data note; an unrelated person"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/analysis/capital_flows_data_integrator.py"
+reason = "Names a historical disinflation episode in analysis code or report text; a public economic event, not a private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/analysis/z1_comprehensive_report_generator.py"
+reason = "Names a historical disinflation episode in analysis code or report text; a public economic event, not a private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/demo_capital_flows_reports.py"
+reason = "Names a historical disinflation episode in analysis code or report text; a public economic event, not a private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/generate_z1_comprehensive_reports.py"
+reason = "Names a historical disinflation episode in analysis code or report text; a public economic event, not a private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/reporting/capital_flows_latex_templates.py"
+reason = "Names a historical disinflation episode in analysis code or report text; a public economic event, not a private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/z1_bop_enhanced_latex_templates.py"
+reason = "Names a historical disinflation episode in analysis code or report text; a public economic event, not a private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/z1_bop_simple_reports.py"
+reason = "Names a historical disinflation episode in analysis code or report text; a public economic event, not a private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/z1_bop_visualization_engine.py"
+reason = "Names a historical disinflation episode in analysis code or report text; a public economic event, not a private name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/src/z1_bop_historical_analyzer.py"
+reason = "Names a historical disinflation episode in analysis code or report text; a public economic event, not a private name; also break-type labels for historical episodes (same public reason for every flagged line)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "anu/README.md"
+reason = "Names the repository's own public site hostname"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "anu/scripts/README.md"
+reason = "Names the repository's own public site hostname"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "anu/series_registry.json"
+reason = "Names the repository's own public site hostname"
+owner = "repository-maintainer"
+review_by = 2027-06-30

@@ -54,8 +54,19 @@ The platform reads source data from `DATA_ROOT` and writes its outputs to
 | `BANXICO_TOKEN` | Banco de Mexico SIE API token | — |
 | `COMTRADE_API_KEY` | UN Comtrade API key | — |
 
-Copy `.env.example` to `.env` and fill in your own values, or export them in
-your shell:
+Copy `.env.example` to `.env` and fill in your own values, then check the setup:
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env
+python scripts/check_setup.py
+```
+
+`check_setup.py` prints `OK` or `MISSING <name>: <how to fix>` for every variable listed in
+`.env.example`. `paths.py` in the repository root resolves `DATA_ROOT` and `OUTPUT_ROOT`
+(command line, then environment, then `.env`, then the defaults above).
+
+Or export the variables in your shell:
 
 ```bash
 export DATA_ROOT=/path/to/your/data
